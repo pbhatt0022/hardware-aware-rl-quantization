@@ -1,0 +1,20 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated notebook artifacts
+jetson_hardware_data.json
+ppo_convergence.png
+ablation_study.png
